@@ -1,0 +1,120 @@
+   Compiling js-rust v0.1.0 (/home/steve/文档/vibe coding/js-rust)
+error[E0308]: mismatched types
+   --> src/interpreter.rs:622:61
+    |
+622 |           let array_iterator_factory = create_native(&interp, |interp, this, _| {
+    |  ______________________________________-------------__________^
+    | |                                      |
+    | |                                      arguments to this function are incorrect
+623 | |             let mut props = HashMap::new();
+624 | |             props.insert("target".to_string(), PropertyDescriptor::default_data(this.clone()));
+625 | |             props.insert("index".to_string(), PropertyDescriptor::default_data(JsValue::Number(0.0)));
+...   |
+644 | |             Ok(JsValue::Object(Arc::new(Mutex::new(ObjectData { properties: props, prototype: Some(interp.generator_proto.clone()), extensible: true }))))
+645 | |         });
+    | |_________^ expected fn pointer, found closure
+    |
+    = note: expected fn pointer `for<'a> fn(&'a mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>`
+                  found closure `{closure@src/interpreter.rs:622:61: 622:78}`
+note: closures can only be coerced to `fn` types if they do not capture any variables
+   --> src/interpreter.rs:626:27
+    |
+626 |             let next_fn = create_native(interp, |interp, iter_this, _| {
+    |                           ^^^^^^^^^^^^^ `create_native` captured here
+note: closure parameter defined here
+   --> src/interpreter.rs:335:52
+    |
+335 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0308]: mismatched types
+   --> src/interpreter.rs:665:62
+    |
+665 |           let string_iterator_factory = create_native(&interp, |interp, this, _| {
+    |  _______________________________________-------------__________^
+    | |                                       |
+    | |                                       arguments to this function are incorrect
+666 | |             let mut props = HashMap::new();
+667 | |             props.insert("target".to_string(), PropertyDescriptor::default_data(this.clone()));
+668 | |             props.insert("index".to_string(), PropertyDescriptor::default_data(JsValue::Number(0.0)));
+...   |
+686 | |             Ok(JsValue::Object(Arc::new(Mutex::new(ObjectData { properties: props, prototype: Some(interp.generator_proto.clone()), extensible: true }))))
+687 | |         });
+    | |_________^ expected fn pointer, found closure
+    |
+    = note: expected fn pointer `for<'a> fn(&'a mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>`
+                  found closure `{closure@src/interpreter.rs:665:62: 665:79}`
+note: closures can only be coerced to `fn` types if they do not capture any variables
+   --> src/interpreter.rs:669:27
+    |
+669 |             let next_fn = create_native(interp, |interp, iter_this, _| {
+    |                           ^^^^^^^^^^^^^ `create_native` captured here
+note: closure parameter defined here
+   --> src/interpreter.rs:335:52
+    |
+335 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: variable does not need to be mutable
+   --> src/parser.rs:336:25
+    |
+336 |                     let mut pattern = self.parse_binding_pattern(allow_in)?;
+    |                         ----^^^^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/parser.rs:961:13
+    |
+961 |         let mut is_default = false;
+    |             ----^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: unused variable: `i`
+    --> src/interpreter.rs:1688:22
+     |
+1688 |                 for (i, elem) in elements.iter().enumerate() {
+     |                      ^ help: if this is intentional, prefix it with an underscore: `_i`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `promise_rej_for_step`
+    --> src/interpreter.rs:3173:33
+     |
+3173 | ...                   let promise_rej_for_step = promise_rej.clone();
+     |                           ^^^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_promise_rej_for_step`
+
+warning: variable does not need to be mutable
+    --> src/interpreter.rs:3359:21
+     |
+3359 |                 let mut my_env = record_arc.lock().unwrap().environment.clone();
+     |                     ----^^^^^^
+     |                     |
+     |                     help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:37:20
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variable does not need to be mutable
+  --> src/ai_vercel.rs:72:9
+   |
+72 |     let mut payload = vercel_to_openai(&model_id, &options_json, is_stream, mode);
+   |         ----^^^^^^^
+   |         |
+   |         help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:83:68
+   |
+83 |     let runner = JsValue::NativeFunctionWithClosure(Arc::new(move |interp, _, args| {
+   |                                                                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+For more information about this error, try `rustc --explain E0308`.
+warning: `js-rust` (bin "js-rust") generated 8 warnings
+error: could not compile `js-rust` (bin "js-rust") due to 2 previous errors; 8 warnings emitted

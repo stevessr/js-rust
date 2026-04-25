@@ -1,0 +1,571 @@
+   Compiling js-rust v0.1.0 (/home/steve/文档/vibe coding/js-rust)
+warning: unused import: `crate::lexer::Token`
+ --> src/interpreter.rs:3:5
+  |
+3 | use crate::lexer::Token;
+  |     ^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/parser.rs:427:25
+    |
+427 |                     let mut pattern = self.parse_binding_pattern(allow_in)?;
+    |                         ----^^^^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+    --> src/parser.rs:1505:13
+     |
+1505 |         let mut is_default = false;
+     |             ----^^^^^^^^^^
+     |             |
+     |             help: remove this `mut`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:188:30
+    |
+188 |         let create_native = |interp: &Interpreter, f| {
+    |                              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `create_native`
+   --> src/interpreter.rs:188:13
+    |
+188 |         let create_native = |interp: &Interpreter, f| {
+    |             ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_create_native`
+
+warning: unused variable: `obj`
+   --> src/interpreter.rs:207:41
+    |
+207 |     fn get_property_internal(&mut self, obj: JsValue, name: &str, receiver: JsValue) -> Result<JsValue, JsValue> {
+    |                                         ^^^ help: if this is intentional, prefix it with an underscore: `_obj`
+
+warning: unused variable: `name`
+   --> src/interpreter.rs:207:55
+    |
+207 |     fn get_property_internal(&mut self, obj: JsValue, name: &str, receiver: JsValue) -> Result<JsValue, JsValue> {
+    |                                                       ^^^^ help: if this is intentional, prefix it with an underscore: `_name`
+
+warning: unused variable: `receiver`
+   --> src/interpreter.rs:207:67
+    |
+207 |     fn get_property_internal(&mut self, obj: JsValue, name: &str, receiver: JsValue) -> Result<JsValue, JsValue> {
+    |                                                                   ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_receiver`
+
+warning: unused variable: `obj`
+   --> src/interpreter.rs:216:41
+    |
+216 |     fn set_property_internal(&mut self, obj: JsValue, name: &str, val: JsValue, receiver: JsValue) -> Result<(), JsValue> {
+    |                                         ^^^ help: if this is intentional, prefix it with an underscore: `_obj`
+
+warning: unused variable: `name`
+   --> src/interpreter.rs:216:55
+    |
+216 |     fn set_property_internal(&mut self, obj: JsValue, name: &str, val: JsValue, receiver: JsValue) -> Result<(), JsValue> {
+    |                                                       ^^^^ help: if this is intentional, prefix it with an underscore: `_name`
+
+warning: unused variable: `val`
+   --> src/interpreter.rs:216:67
+    |
+216 |     fn set_property_internal(&mut self, obj: JsValue, name: &str, val: JsValue, receiver: JsValue) -> Result<(), JsValue> {
+    |                                                                   ^^^ help: if this is intentional, prefix it with an underscore: `_val`
+
+warning: unused variable: `receiver`
+   --> src/interpreter.rs:216:81
+    |
+216 |     fn set_property_internal(&mut self, obj: JsValue, name: &str, val: JsValue, receiver: JsValue) -> Result<(), JsValue> {
+    |                                                                                 ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_receiver`
+
+warning: unused variable: `stmt`
+   --> src/interpreter.rs:240:38
+    |
+240 |     fn evaluate_statement(&mut self, stmt: &Statement, this_val: &JsValue) -> EvaluationResult {
+    |                                      ^^^^ help: if this is intentional, prefix it with an underscore: `_stmt`
+
+warning: unused variable: `this_val`
+   --> src/interpreter.rs:240:56
+    |
+240 |     fn evaluate_statement(&mut self, stmt: &Statement, this_val: &JsValue) -> EvaluationResult {
+    |                                                        ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_this_val`
+
+warning: unused variable: `expr`
+   --> src/interpreter.rs:245:39
+    |
+245 |     fn evaluate_expression(&mut self, expr: &Expression, this_val: &JsValue) -> Result<JsValue, JsValue> {
+    |                                       ^^^^ help: if this is intentional, prefix it with an underscore: `_expr`
+
+warning: unused variable: `this_val`
+   --> src/interpreter.rs:245:58
+    |
+245 |     fn evaluate_expression(&mut self, expr: &Expression, this_val: &JsValue) -> Result<JsValue, JsValue> {
+    |                                                          ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_this_val`
+
+warning: unused variable: `func`
+   --> src/interpreter.rs:250:37
+    |
+250 |     pub fn call_function(&mut self, func: JsValue, args: Vec<JsValue>, this_binding: JsValue) -> Result<JsValue, JsValue> {
+    |                                     ^^^^ help: if this is intentional, prefix it with an underscore: `_func`
+
+warning: unused variable: `args`
+   --> src/interpreter.rs:250:52
+    |
+250 |     pub fn call_function(&mut self, func: JsValue, args: Vec<JsValue>, this_binding: JsValue) -> Result<JsValue, JsValue> {
+    |                                                    ^^^^ help: if this is intentional, prefix it with an underscore: `_args`
+
+warning: unused variable: `this_binding`
+   --> src/interpreter.rs:250:72
+    |
+250 |     pub fn call_function(&mut self, func: JsValue, args: Vec<JsValue>, this_binding: JsValue) -> Result<JsValue, JsValue> {
+    |                                                                        ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_this_binding`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:37:20
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variable does not need to be mutable
+  --> src/ai_vercel.rs:72:9
+   |
+72 |     let mut payload = vercel_to_openai(&model_id, &options_json, is_stream, mode);
+   |         ----^^^^^^^
+   |         |
+   |         help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:83:68
+   |
+83 |     let runner = JsValue::NativeFunctionWithClosure(Arc::new(move |interp: &mut Interpreter, _this: JsValue, args: Vec<JsValue>| {
+   |                                                                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variant `Backtick` is never constructed
+  --> src/lexer.rs:11:492
+   |
+ 2 | ...um Token {
+   |       ----- variant in this enum
+...
+11 | ...us, Minus, Star, Exp, Slash, Percent, PercentAssign, PlusPlus, MinusMinus, Assign, PlusAssign, MinusAssign, StarAssign, ExpAssign, SlashAssign, Eq, StrictEq, NotEq, StrictNotEq, Not, Lt, Gt, Lte, Gte, LShift, RShift, URShift, LShiftAssign, RShiftAssign, URShiftAssign, BitAnd, BitOr, BitXor, BitNot, BitAndAssign, BitOrAssign, BitXorAssign, And, Or, Question, Coalesce, Instanceof, In, LParen, RParen, LBrace, RBrace, LBracket, RBracket, Dot, Colon, Comma, Semicolon, Arrow, Ellipsis, Backtick, 
+   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^
+   |
+   = note: `Token` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: fields `get`, `set`, `writable`, `enumerable`, and `configurable` are never read
+  --> src/value.rs:10:9
+   |
+ 8 | pub struct PropertyDescriptor {
+   |            ------------------ fields in this struct
+ 9 |     pub value: Option<JsValue>,
+10 |     pub get: Option<JsValue>,
+   |         ^^^
+11 |     pub set: Option<JsValue>,
+   |         ^^^
+12 |     pub writable: Option<bool>,
+   |         ^^^^^^^^
+13 |     pub enumerable: Option<bool>,
+   |         ^^^^^^^^^^
+14 |     pub configurable: Option<bool>,
+   |         ^^^^^^^^^^^^
+   |
+   = note: `PropertyDescriptor` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: field `extensible` is never read
+  --> src/value.rs:34:9
+   |
+31 | pub struct ObjectData {
+   |            ---------- field in this struct
+...
+34 |     pub extensible: bool,
+   |         ^^^^^^^^^^
+   |
+   = note: `ObjectData` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: fields `value` and `done` are never read
+  --> src/value.rs:38:9
+   |
+37 | pub struct GeneratorResult {
+   |            --------------- fields in this struct
+38 |     pub value: Result<JsValue, JsValue>,
+   |         ^^^^^
+39 |     pub done: bool,
+   |         ^^^^
+
+warning: variants `Next`, `Throw`, and `Return` are never constructed
+  --> src/value.rs:44:5
+   |
+43 | pub enum GenAction {
+   |          --------- variants in this enum
+44 |     Next(JsValue),
+   |     ^^^^
+45 |     Throw(JsValue),
+   |     ^^^^^
+46 |     Return(JsValue),
+   |     ^^^^^^
+   |
+   = note: `GenAction` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+
+warning: fields `sender`, `receiver`, `thread_handle`, and `done` are never read
+  --> src/value.rs:50:9
+   |
+49 | pub struct GeneratorState {
+   |            -------------- fields in this struct
+50 |     pub sender: std::sync::mpsc::Sender<GenAction>,
+   |         ^^^^^^
+51 |     pub receiver: std::sync::mpsc::Receiver<GeneratorResult>,
+   |         ^^^^^^^^
+52 |     pub thread_handle: Option<std::thread::JoinHandle<()>>,
+   |         ^^^^^^^^^^^^^
+53 |     pub done: bool,
+   |         ^^^^
+
+warning: fields `0` and `2` are never read
+  --> src/value.rs:66:9
+   |
+65 |     NativeFunctionWithProperties(
+   |     ---------------------------- fields in this variant
+66 |         fn(&mut crate::interpreter::Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+67 |         Arc<Mutex<HashMap<String, PropertyDescriptor>>>,
+68 |         Option<Box<JsValue>>,
+   |         ^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `JsValue` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+66 ~         (),
+67 |         Arc<Mutex<HashMap<String, PropertyDescriptor>>>,
+68 ~         (),
+   |
+
+warning: multiple variants are never constructed
+  --> src/value.rs:58:5
+   |
+57 | pub enum JsValue {
+   |          ------- variants in this enum
+58 |     Number(f64),
+   |     ^^^^^^
+59 |     BigInt(String),
+   |     ^^^^^^
+60 |     String(String),
+61 |     Boolean(bool),
+   |     ^^^^^^^
+62 |     Null,
+   |     ^^^^
+63 |     Undefined,
+64 |     NativeFunction(fn(&mut crate::interpreter::Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>),
+   |     ^^^^^^^^^^^^^^
+...
+70 |     NativeFunctionWithClosure(
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+73 |     Function {
+   |     ^^^^^^^^
+...
+84 |     Generator(Arc<Mutex<GeneratorState>>, Arc<Mutex<Option<JsValue>>>),
+   |     ^^^^^^^^^
+85 |     Object(Arc<Mutex<ObjectData>>),
+86 |     Array {
+   |     ^^^^^
+...
+90 |     Map(Arc<Mutex<std::collections::HashMap<JsValue, JsValue>>>, Arc<Mutex<Option<JsValue>>>),
+   |     ^^^
+91 |     Set(Arc<Mutex<std::collections::HashSet<JsValue>>>, Arc<Mutex<Option<JsValue>>>),
+   |     ^^^
+92 |     Proxy(Box<JsValue>, Box<JsValue>),
+   |     ^^^^^
+...
+97 |     RegExp(Arc<regress::Regex>, String, String, Arc<Mutex<usize>>),
+   |     ^^^^^^
+   |
+   = note: `JsValue` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+
+warning: methods `is_object`, `to_number`, `to_boolean`, `is_truthy`, and `to_property_key` are never used
+   --> src/value.rs:202:12
+    |
+201 | impl JsValue {
+    | ------------ methods in this implementation
+202 |     pub fn is_object(&self) -> bool {
+    |            ^^^^^^^^^
+...
+206 |     pub fn to_number(&self) -> f64 {
+    |            ^^^^^^^^^
+...
+224 |     pub fn to_boolean(&self) -> bool {
+    |            ^^^^^^^^^^
+...
+278 |     pub fn is_truthy(&self) -> bool {
+    |            ^^^^^^^^^
+...
+282 |     pub fn to_property_key(&self) -> String {
+    |            ^^^^^^^^^^^^^^^
+
+warning: fields `value`, `is_const`, and `initialized` are never read
+ --> src/environment.rs:6:9
+  |
+5 | pub struct Binding {
+  |            ------- fields in this struct
+6 |     pub value: JsValue,
+  |         ^^^^^
+7 |     pub is_const: bool,
+  |         ^^^^^^^^
+8 |     pub initialized: bool,
+  |         ^^^^^^^^^^^
+
+warning: multiple associated items are never used
+   --> src/environment.rs:26:12
+    |
+ 17 | impl Environment {
+    | ---------------- associated items in this implementation
+...
+ 26 |     pub fn new_with_parent(parent: Arc<Mutex<Environment>>) -> Self {
+    |            ^^^^^^^^^^^^^^^
+...
+ 42 |     pub fn define(&mut self, name: String, is_const: bool, initialized: bool) {
+    |            ^^^^^^
+...
+ 50 |     pub fn set(&mut self, name: String, value: JsValue) {
+    |            ^^^
+...
+ 61 |     pub fn initialize(&mut self, name: &str, value: JsValue) -> Result<(), String> {
+    |            ^^^^^^^^^^
+...
+ 74 |     pub fn assign(&mut self, name: &str, value: JsValue) -> Result<(), String> {
+    |            ^^^^^^
+...
+ 98 |     pub fn get(&self, name: &str) -> Result<JsValue, String> {
+    |            ^^^
+...
+117 |     pub fn get_parent(&self) -> Option<Arc<Mutex<Environment>>> {
+    |            ^^^^^^^^^^
+
+warning: constant `PROMISE_POLYFILL` is never used
+ --> src/interpreter.rs:8:7
+  |
+8 | const PROMISE_POLYFILL: &str = r#"
+  |       ^^^^^^^^^^^^^^^^
+
+warning: fields `func`, `args`, and `this_binding` are never read
+  --> src/interpreter.rs:69:9
+   |
+68 | pub struct TailCall {
+   |            -------- fields in this struct
+69 |     pub func: JsValue,
+   |         ^^^^
+70 |     pub args: Vec<JsValue>,
+   |         ^^^^
+71 |     pub this_binding: JsValue,
+   |         ^^^^^^^^^^^^
+
+warning: variants `Return`, `TailCall`, `Break`, `Continue`, and `Error` are never constructed
+  --> src/interpreter.rs:77:5
+   |
+74 | pub enum EvaluationResult {
+   |          ---------------- variants in this enum
+...
+77 |     Return(JsValue),
+   |     ^^^^^^
+78 |     TailCall(TailCall),
+   |     ^^^^^^^^
+79 |     Break { value: Option<JsValue>, label: Option<String> },
+   |     ^^^^^
+80 |     Continue { value: Option<JsValue>, label: Option<String> },
+   |     ^^^^^^^^
+81 |     Error(JsValue),
+   |     ^^^^^
+
+warning: method `update_empty` is never used
+  --> src/interpreter.rs:96:12
+   |
+88 | impl EvaluationResult {
+   | --------------------- method in this implementation
+...
+96 |     pub fn update_empty(self, prev: JsValue) -> Self {
+   |            ^^^^^^^^^^^^
+
+warning: field `to_primitive_symbol` is never read
+   --> src/interpreter.rs:115:9
+    |
+104 | pub struct Interpreter {
+    |            ----------- field in this struct
+...
+115 |     pub to_primitive_symbol: JsValue,
+    |         ^^^^^^^^^^^^^^^^^^^
+
+warning: fields `source_path`, `environment`, `namespace`, `evaluated`, and `statements` are never read
+   --> src/interpreter.rs:125:9
+    |
+124 | pub struct ModuleRecord {
+    |            ------------ fields in this struct
+125 |     pub source_path: String,
+    |         ^^^^^^^^^^^
+126 |     pub environment: Arc<Mutex<Environment>>,
+    |         ^^^^^^^^^^^
+127 |     pub namespace: JsValue,
+    |         ^^^^^^^^^
+128 |     pub evaluated: bool,
+    |         ^^^^^^^^^
+129 |     pub statements: Vec<Statement>,
+    |         ^^^^^^^^^^
+
+warning: multiple methods are never used
+   --> src/interpreter.rs:133:12
+    |
+132 | impl Interpreter {
+    | ---------------- methods in this implementation
+133 |     pub fn clone_for_thread(&self) -> Self {
+    |            ^^^^^^^^^^^^^^^^
+...
+203 |     pub fn get_property(&mut self, obj: JsValue, name: &str) -> Result<JsValue, JsValue> {
+    |            ^^^^^^^^^^^^
+...
+207 |     fn get_property_internal(&mut self, obj: JsValue, name: &str, receiver: JsValue) -> Result<JsValue, JsValue> {
+    |        ^^^^^^^^^^^^^^^^^^^^^
+...
+212 |     pub fn set_property(&mut self, obj: JsValue, name: &str, val: JsValue) -> Result<(), JsValue> {
+    |            ^^^^^^^^^^^^
+...
+216 |     fn set_property_internal(&mut self, obj: JsValue, name: &str, val: JsValue, receiver: JsValue) -> Result<(), JsValue> {
+    |        ^^^^^^^^^^^^^^^^^^^^^
+...
+245 |     fn evaluate_expression(&mut self, expr: &Expression, this_val: &JsValue) -> Result<JsValue, JsValue> {
+    |        ^^^^^^^^^^^^^^^^^^^
+...
+250 |     pub fn call_function(&mut self, func: JsValue, args: Vec<JsValue>, this_binding: JsValue) -> Result<JsValue, JsValue> {
+    |            ^^^^^^^^^^^^^
+...
+312 |     fn assign_pattern_internal(&mut self, _p: &BindingPattern, _v: JsValue, _init: bool) -> Result<(), JsValue> { Ok(()) }
+    |        ^^^^^^^^^^^^^^^^^^^^^^^
+313 |     pub fn construct(&mut self, _f: JsValue, _args: Vec<JsValue>, _nt: JsValue) -> Result<JsValue, JsValue> { Ok(JsValue::Undefined) }
+    |            ^^^^^^^^^
+314 |     pub fn throw_error(&mut self, _n: &str, _m: &str) -> JsValue { JsValue::Undefined }
+    |            ^^^^^^^^^^^
+
+warning: function `init_ai_mcp` is never used
+ --> src/ai_mcp.rs:6:8
+  |
+6 | pub fn init_ai_mcp(interp: &mut Interpreter) {
+  |        ^^^^^^^^^^^
+
+warning: function `create_object` is never used
+   --> src/ai_mcp.rs:110:4
+    |
+110 | fn create_object(interp: &Interpreter) -> JsValue {
+    |    ^^^^^^^^^^^^^
+
+warning: function `call_ai_api` is never used
+   --> src/ai_mcp.rs:118:4
+    |
+118 | fn call_ai_api(interp: &mut Interpreter, provider: &str, api_key: &str, base_url: &str, model: Option<&str>, options: JsValue) -> Result<JsValue, JsValue> {
+    |    ^^^^^^^^^^^
+
+warning: function `perform_ai_request` is never used
+   --> src/ai_mcp.rs:182:4
+    |
+182 | fn perform_ai_request(provider: &str, api_key: &str, base_url: &str, model: Option<String>, options: serde_json::Value) -> Result<serde_json::Value, String> {
+    |    ^^^^^^^^^^^^^^^^^^
+
+warning: function `call_mcp_tool` is never used
+   --> src/ai_mcp.rs:242:4
+    |
+242 | fn call_mcp_tool(interp: &mut Interpreter, server: String, tool: String, arguments: JsValue) -> Result<JsValue, JsValue> {
+    |    ^^^^^^^^^^^^^
+
+warning: function `val_to_json` is never used
+   --> src/ai_mcp.rs:281:8
+    |
+281 | pub fn val_to_json(interp: &mut Interpreter, val: JsValue) -> serde_json::Value {
+    |        ^^^^^^^^^^^
+
+warning: function `json_to_val` is never used
+   --> src/ai_mcp.rs:306:8
+    |
+306 | pub fn json_to_val(interp: &mut Interpreter, json: &serde_json::Value) -> JsValue {
+    |        ^^^^^^^^^^^
+
+warning: function `init_vercel_ai` is never used
+ --> src/ai_vercel.rs:6:8
+  |
+6 | pub fn init_vercel_ai(interp: &mut Interpreter, ai_obj: &JsValue) {
+  |        ^^^^^^^^^^^^^^
+
+warning: function `create_provider` is never used
+  --> src/ai_vercel.rs:37:4
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |    ^^^^^^^^^^^^^^^
+
+warning: function `call_vercel_sdk` is never used
+  --> src/ai_vercel.rs:52:4
+   |
+52 | fn call_vercel_sdk(interp: &mut Interpreter, options: JsValue, mode: &str, is_stream: bool) -> Result<JsValue, JsValue> {
+   |    ^^^^^^^^^^^^^^^
+
+warning: function `vercel_to_openai` is never used
+   --> src/ai_vercel.rs:174:4
+    |
+174 | fn vercel_to_openai(model_id: &str, options: &serde_json::Value, stream: bool, mode: &str) -> serde_json::Value {
+    |    ^^^^^^^^^^^^^^^^
+
+warning: function `perform_request` is never used
+   --> src/ai_vercel.rs:217:4
+    |
+217 | fn perform_request(provider: &str, api_key: &str, payload: serde_json::Value, stream: bool) -> Result<serde_json::Value, String> {
+    |    ^^^^^^^^^^^^^^^
+
+warning: function `create_async_iterator` is never used
+   --> src/ai_vercel.rs:257:4
+    |
+257 | fn create_async_iterator(interp: &mut Interpreter, data: serde_json::Value) -> JsValue {
+    |    ^^^^^^^^^^^^^^^^^^^^^
+
+warning: `js-rust` (bin "js-rust") generated 53 warnings (run `cargo fix --bin "js-rust" -p js-rust` to apply 22 suggestions)
+    Finished `release` profile [optimized] target(s) in 2.02s
+     Running `target/release/js-rust --test262 test262/test`
+Running Test262 directory target: test262/test
+Using harness directory: test262/harness
+Running tests in test262/test (36356 discovered) with batched mode (batch size 2000)...
+Batch 1/19 done | offset 0 limit 2000 | pass 1960/2000 (98.00%) | failed 40 | skipped 0
+Progress: 2000/36356 processed | passed 1960 | failed 40 | skipped 0 | pass rate 98.00%
+Batch 2/19 done | offset 2000 limit 2000 | pass 2000/2000 (100.00%) | failed 0 | skipped 0
+Progress: 4000/36356 processed | passed 3960 | failed 40 | skipped 0 | pass rate 99.00%
+Batch 3/19 done | offset 4000 limit 2000 | pass 2000/2000 (100.00%) | failed 0 | skipped 0
+Progress: 6000/36356 processed | passed 5960 | failed 40 | skipped 0 | pass rate 99.33%
+Batch 4/19 done | offset 6000 limit 2000 | pass 1964/2000 (98.20%) | failed 36 | skipped 0
+Progress: 8000/36356 processed | passed 7924 | failed 76 | skipped 0 | pass rate 99.05%
+Batch 5/19 done | offset 8000 limit 2000 | pass 2000/2000 (100.00%) | failed 0 | skipped 0
+Progress: 10000/36356 processed | passed 9924 | failed 76 | skipped 0 | pass rate 99.24%
+Batch 6/19 done | offset 10000 limit 2000 | pass 2000/2000 (100.00%) | failed 0 | skipped 0
+Progress: 12000/36356 processed | passed 11924 | failed 76 | skipped 0 | pass rate 99.37%
+Batch 7/19 done | offset 12000 limit 2000 | pass 1800/2000 (90.00%) | failed 200 | skipped 0
+Progress: 14000/36356 processed | passed 13724 | failed 276 | skipped 0 | pass rate 98.03%
+Batch 8/19 done | offset 14000 limit 2000 | pass 1998/2000 (99.90%) | failed 2 | skipped 0
+Progress: 16000/36356 processed | passed 15722 | failed 278 | skipped 0 | pass rate 98.26%
+Batch 9/19 done | offset 16000 limit 2000 | pass 1855/2000 (92.75%) | failed 145 | skipped 0
+Progress: 18000/36356 processed | passed 17577 | failed 423 | skipped 0 | pass rate 97.65%
+Batch 10/19 done | offset 18000 limit 2000 | pass 1778/2000 (88.90%) | failed 222 | skipped 0
+Progress: 20000/36356 processed | passed 19355 | failed 645 | skipped 0 | pass rate 96.78%
+Batch 11/19 done | offset 20000 limit 2000 | pass 1913/2000 (95.65%) | failed 87 | skipped 0
+Progress: 22000/36356 processed | passed 21268 | failed 732 | skipped 0 | pass rate 96.67%
+Batch 12/19 done | offset 22000 limit 2000 | pass 1947/2000 (97.35%) | failed 53 | skipped 0
+Progress: 24000/36356 processed | passed 23215 | failed 785 | skipped 0 | pass rate 96.73%
+Batch 13/19 done | offset 24000 limit 2000 | pass 1855/2000 (92.75%) | failed 145 | skipped 0
+Progress: 26000/36356 processed | passed 25070 | failed 930 | skipped 0 | pass rate 96.42%
+Batch 14/19 done | offset 26000 limit 2000 | pass 1412/2000 (70.60%) | failed 588 | skipped 0
+Progress: 28000/36356 processed | passed 26482 | failed 1518 | skipped 0 | pass rate 94.58%
+Batch 15/19 done | offset 28000 limit 2000 | pass 1861/2000 (93.05%) | failed 139 | skipped 0
+Progress: 30000/36356 processed | passed 28343 | failed 1657 | skipped 0 | pass rate 94.48%
+Batch 16/19 done | offset 30000 limit 2000 | pass 1855/2000 (92.75%) | failed 145 | skipped 0
+Progress: 32000/36356 processed | passed 30198 | failed 1802 | skipped 0 | pass rate 94.37%
+Batch 17/19 done | offset 32000 limit 2000 | pass 1820/2000 (91.00%) | failed 180 | skipped 0
+Progress: 34000/36356 processed | passed 32018 | failed 1982 | skipped 0 | pass rate 94.17%
+Batch 18/19 done | offset 34000 limit 2000 | pass 1717/2000 (85.85%) | failed 283 | skipped 0
+Progress: 36000/36356 processed | passed 33735 | failed 2265 | skipped 0 | pass rate 93.71%
+Batch 19/19 done | offset 36000 limit 356 | pass 351/356 (98.60%) | failed 5 | skipped 0
+Progress: 36356/36356 processed | passed 34086 | failed 2270 | skipped 0 | pass rate 93.76%
+
+Test262 Results: 34086/36356 passed (93.76%) | failed: 2270 | skipped: 0 | discovered: 36356

@@ -1,0 +1,100 @@
+test262/test/annexB/language/statements/class/subclass/superclass-prototype-emulates-undefined.js:      ii. If Type(protoParent) is neither Object nor Null, throw a TypeError exception.
+test262/test/annexB/language/statements/class/subclass/superclass-emulates-undefined.js:    f. Else if IsConstructor(superclass) is false, throw a TypeError exception.
+test262/test/annexB/language/statements/class/subclass/superclass-emulates-undefined.js:assert.throws(TypeError, function() {
+test262/test/annexB/language/statements/for-await-of/iterator-close-return-emulates-undefined-throws-when-called.js:  // protocol throws a `TypeError` because `null` isn't an object.
+test262/test/annexB/language/statements/for-await-of/iterator-close-return-emulates-undefined-throws-when-called.js:           assert.sameValue(e.constructor, TypeError,
+test262/test/annexB/language/statements/for-await-of/iterator-close-return-emulates-undefined-throws-when-called.js:                            "expected TypeError because " +
+test262/test/annexB/language/statements/for-of/iterator-close-return-emulates-undefined-throws-when-called.js:assert.throws(TypeError, function() {
+test262/test/annexB/language/statements/for-of/iterator-close-return-emulates-undefined-throws-when-called.js:  // protocol throws a `TypeError` because `null` isn't an object.
+test262/test/annexB/language/expressions/yield/star-iterable-return-emulates-undefined-throws-when-called.js:assert.throws(TypeError, function() {
+test262/test/annexB/language/expressions/yield/star-iterable-return-emulates-undefined-throws-when-called.js:  // protocol will then throw a `TypeError` because `null` isn't an object.
+test262/test/annexB/language/expressions/yield/star-iterable-throw-emulates-undefined-throws-when-called.js:        4. If Type(innerResult) is not Object, throw a TypeError exception.
+test262/test/annexB/language/expressions/yield/star-iterable-throw-emulates-undefined-throws-when-called.js:assert.throws(TypeError, function() {
+test262/test/annexB/language/expressions/yield/star-iterable-throw-emulates-undefined-throws-when-called.js:  // protocol will then throw a `TypeError` because `null` isn't an object.
+test262/test/annexB/built-ins/unescape/to-string-err-symbol.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/unescape/to-primitive-err.js:description: If [Symbol.toPrimitive] method returned an object, it should throw a TypeError
+test262/test/annexB/built-ins/unescape/to-primitive-err.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/unescape/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/unescape/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/TypedArrayConstructors/from/iterator-method-emulates-undefined.js:  5. If Type(iterator) is not Object, throw a TypeError exception.
+test262/test/annexB/built-ins/TypedArrayConstructors/from/iterator-method-emulates-undefined.js:  assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fontcolor/B.2.3.7.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fontcolor/B.2.3.7.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fontcolor/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/fontcolor/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/link/B.2.3.10.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/link/B.2.3.10.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/link/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/link/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/sup/B.2.3.14.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/sup/B.2.3.14.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/sup/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/sup/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/substr/this-non-obj-coerce.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/substr/this-non-obj-coerce.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/substr/start-to-int-err.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/substr/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/substr/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/substr/length-to-int-err.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/blink/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/blink/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/blink/B.2.3.4.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/blink/B.2.3.4.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/bold/B.2.3.5.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/bold/B.2.3.5.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/bold/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/bold/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/big/B.2.3.3.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/big/B.2.3.3.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/big/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/big/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/fixed/B.2.3.6.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fixed/B.2.3.6.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fixed/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/fixed/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/sub/B.2.3.13.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/sub/B.2.3.13.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/sub/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/sub/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/fontsize/B.2.3.8.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fontsize/B.2.3.8.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/fontsize/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/fontsize/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/italics/B.2.3.9.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/italics/B.2.3.9.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/italics/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/italics/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/strike/B.2.3.12.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/strike/B.2.3.12.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/strike/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/strike/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/anchor/B.2.3.2.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/anchor/B.2.3.2.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/anchor/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/anchor/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/String/prototype/small/B.2.3.11.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/small/B.2.3.11.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/String/prototype/small/not-a-constructor.js:  7. If IsConstructor(constructor) is false, throw a TypeError exception.
+test262/test/annexB/built-ins/String/prototype/small/not-a-constructor.js:assert.throws(TypeError, () => {
+test262/test/annexB/built-ins/RegExp/prototype/compile/flags-to-string-err.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/flags-to-string-err.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-distinct.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-to-string-err.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-to-string-err.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-immutable-lastindex.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-immutable-lastindex.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:       a. Throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/this-not-object.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-same.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-props.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:       a. If flags is not undefined, throw a TypeError exception.
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:assert.throws(TypeError, function() {
+test262/test/annexB/built-ins/RegExp/prototype/compile/pattern-regexp-flags-defined.js:assert.throws(TypeError, function() {

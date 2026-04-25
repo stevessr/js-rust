@@ -1,0 +1,1015 @@
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.45
+   Compiling libc v0.2.185
+   Compiling smallvec v1.15.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling bytes v1.11.1
+   Compiling parking_lot_core v0.9.12
+   Compiling pin-project-lite v0.2.17
+   Compiling futures-core v0.3.32
+   Compiling scopeguard v1.2.0
+   Compiling find-msvc-tools v0.1.9
+   Compiling shlex v1.3.0
+   Compiling memchr v2.8.0
+   Compiling vcpkg v0.2.15
+   Compiling futures-sink v0.3.32
+   Compiling once_cell v1.21.4
+   Compiling pkg-config v0.3.33
+   Compiling slab v0.4.12
+   Compiling litemap v0.8.2
+   Compiling writeable v0.6.3
+   Compiling icu_properties_data v2.2.0
+   Compiling utf8_iter v1.0.4
+   Compiling icu_normalizer_data v2.2.0
+   Compiling foreign-types-shared v0.1.1
+   Compiling lock_api v0.4.14
+   Compiling futures-io v0.3.32
+   Compiling httparse v1.10.1
+   Compiling percent-encoding v2.3.2
+   Compiling futures-task v0.3.32
+   Compiling openssl v0.10.77
+   Compiling bitflags v2.11.1
+   Compiling foreign-types v0.3.2
+   Compiling cc v1.2.60
+   Compiling atomic-waker v1.1.2
+   Compiling fnv v1.0.7
+   Compiling native-tls v0.2.18
+   Compiling try-lock v0.2.5
+   Compiling tracing-core v0.1.36
+   Compiling tower-service v0.3.3
+   Compiling futures-channel v0.3.32
+   Compiling log v0.4.29
+   Compiling openssl-probe v0.2.1
+   Compiling sync_wrapper v1.0.2
+   Compiling ipnet v2.12.0
+   Compiling want v0.3.1
+   Compiling base64 v0.22.1
+   Compiling tower-layer v0.3.3
+   Compiling form_urlencoded v1.2.2
+   Compiling zeroize v1.8.2
+   Compiling iri-string v0.7.12
+   Compiling encoding_rs v0.8.35
+   Compiling mime v0.3.17
+   Compiling rustls-pki-types v1.14.0
+   Compiling futures-util v0.3.32
+   Compiling aho-corasick v1.1.4
+   Compiling serde_json v1.0.149
+   Compiling http v1.4.0
+   Compiling tracing v0.1.44
+   Compiling syn v2.0.117
+   Compiling openssl-sys v0.9.113
+   Compiling errno v0.3.14
+   Compiling mio v1.2.0
+   Compiling socket2 v0.6.3
+   Compiling getrandom v0.4.2
+   Compiling http-body v1.0.1
+   Compiling regex-automata v0.4.14
+   Compiling signal-hook-registry v1.4.8
+   Compiling http-body-util v0.1.3
+   Compiling parking_lot v0.12.5
+   Compiling rand v0.10.1
+   Compiling synstructure v0.13.2
+   Compiling zerovec-derive v0.11.3
+   Compiling displaydoc v0.2.5
+   Compiling tokio-macros v2.7.0
+   Compiling openssl-macros v0.1.1
+   Compiling serde_derive v1.0.228
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+   Compiling tokio v1.52.1
+   Compiling zerofrom v0.1.7
+   Compiling yoke v0.8.2
+   Compiling zerovec v0.11.6
+   Compiling zerotrie v0.2.4
+   Compiling regex v1.12.3
+   Compiling tinystr v0.8.3
+   Compiling potential_utf v0.1.5
+   Compiling icu_collections v2.2.0
+   Compiling icu_locale_core v2.2.0
+   Compiling serde v1.0.228
+   Compiling icu_provider v2.2.0
+   Compiling icu_properties v2.2.0
+   Compiling icu_normalizer v2.2.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling idna_adapter v1.2.1
+   Compiling idna v1.1.0
+   Compiling url v2.5.8
+   Compiling tokio-util v0.7.18
+   Compiling tokio-native-tls v0.3.1
+   Compiling tower v0.5.3
+   Compiling tower-http v0.6.8
+   Compiling h2 v0.4.13
+   Compiling hyper v1.9.0
+   Compiling hyper-util v0.1.20
+   Compiling hyper-tls v0.6.0
+   Compiling reqwest v0.12.28
+   Compiling js-rust v0.1.0 (/home/steve/文档/vibe coding/js-rust)
+warning: variable does not need to be mutable
+   --> src/parser.rs:334:25
+    |
+334 |                     let mut pattern = self.parse_binding_pattern(allow_in)?;
+    |                         ----^^^^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:317:13
+    |
+317 |         let mut func_proto_props: HashMap<String, PropertyDescriptor> = HashMap::new();
+    |             ----^^^^^^^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:411:13
+    |
+411 |         let mut make_ctor = move |name: &str, proto: JsValue| {
+    |             ----^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:704:13
+    |
+704 |         let mut make_err = move |name: &str| {
+    |             ----^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:876:107
+    |
+876 |         reflect_props.insert("has".to_string(), PropertyDescriptor::default_data(JsValue::NativeFunction(|interp, _, args| {
+    |                                                                                                           ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:379:111
+    |
+379 |         func_proto_props.insert("bind".to_string(), PropertyDescriptor::default_data(JsValue::NativeFunction(|interp, this, args| {
+    |                                                                                                               ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:325:30
+    |
+325 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |                              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `create_native`
+   --> src/interpreter.rs:325:13
+    |
+325 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |             ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_create_native`
+
+warning: unused variable: `i`
+    --> src/interpreter.rs:1660:22
+     |
+1660 |                 for (i, elem) in elements.iter().enumerate() {
+     |                      ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:37:20
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variable does not need to be mutable
+  --> src/ai_vercel.rs:72:9
+   |
+72 |     let mut payload = vercel_to_openai(&model_id, &options_json, is_stream, mode);
+   |         ----^^^^^^^
+   |         |
+   |         help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:83:68
+   |
+83 |     let runner = JsValue::NativeFunctionWithClosure(Arc::new(move |interp, _, args| {
+   |                                                                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variant `Backtick` is never constructed
+  --> src/lexer.rs:10:476
+   |
+ 2 | ...um Token {
+   |       ----- variant in this enum
+...
+10 | ...us, Minus, Star, Slash, Percent, PercentAssign, PlusPlus, MinusMinus, Assign, PlusAssign, MinusAssign, StarAssign, SlashAssign, Eq, StrictEq, NotEq, StrictNotEq, Not, Lt, Gt, Lte, Gte, LShift, RShift, URShift, LShiftAssign, RShiftAssign, URShiftAssign, BitAnd, BitOr, BitXor, BitNot, BitAndAssign, BitOrAssign, BitXorAssign, And, Or, Question, Coalesce, Instanceof, In, LParen, RParen, LBrace, RBrace, LBracket, RBracket, Dot, Colon, Comma, Semicolon, Arrow, Ellipsis, Backtick, 
+   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^
+   |
+   = note: `Token` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `get_parent` is never used
+  --> src/environment.rs:80:12
+   |
+11 | impl Environment {
+   | ---------------- method in this implementation
+...
+80 |     pub fn get_parent(&self) -> Option<Arc<Mutex<Environment>>> {
+   |            ^^^^^^^^^^
+
+warning: methods `to_primitive` and `evaluate_binary` are never used
+    --> src/interpreter.rs:1219:8
+     |
+ 164 | impl Interpreter {
+     | ---------------- methods in this implementation
+...
+1219 |     fn to_primitive(&mut self, val: &JsValue, preferred_type: Option<&str>) -> Result<JsValue, JsValue> {
+     |        ^^^^^^^^^^^^
+...
+3241 |     fn evaluate_binary(&mut self, operator: &BinaryOperator, l_val: &JsValue, r_val: &JsValue) -> Result<JsValue, JsValue> {
+     |        ^^^^^^^^^^^^^^^
+
+warning: `js-rust` (bin "js-rust") generated 15 warnings (run `cargo fix --bin "js-rust" -p js-rust` to apply 12 suggestions)
+    Finished `release` profile [optimized] target(s) in 21.77s
+     Running `target/release/js-rust --test262 test262/test/language`
+Running Test262 directory target: test262/test/language
+Using harness directory: test262/harness
+Running tests in test262/test/language (23900 discovered)...
+FAIL: test262/test/language/arguments-object/10.5-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.5-1gs.js - Expected SyntaxError during parse but parsed successfully.
+FAIL: test262/test/language/arguments-object/10.5-7-b-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-10-c-ii-1.js - Unexpected error: Error: foo(10,"sss",1) !== true
+FAIL: test262/test/language/arguments-object/10.6-10-c-ii-2.js - Unexpected error: Error: foo(10,"sss",1) !== true
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-11-b-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-12-2.js - Unexpected error: Error: desc.configurable Expected SameValue(«undefined», «undefined») to be true
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-13-a-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-13-c-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-13-c-2-s.js - Unexpected error: Error: Expected SameValue(«undefined», «undefined») to be false
+FAIL: test262/test/language/arguments-object/10.6-13-c-3-s.js - Unexpected error: Error: desc.configurable Expected SameValue(«undefined», «undefined») to be true
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-14-c-1-s.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-14-c-4-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-2gs.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-6-2.js - HARNESS EVAL FAIL: TypeError
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-7-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/S10.6_A3_T1.js - Unexpected error: Error: #1: arguments object doesn't exists
+FAIL: test262/test/language/arguments-object/S10.6_A4.js - Unexpected error: Error: #1: arguments object doesn't exists
+FAIL: test262/test/language/arguments-object/S10.6_A5_T2.js - Unexpected error: Error: #1: arguments object don't exists
+FAIL: test262/test/language/arguments-object/async-gen-meth-args-trailing-comma-multiple.js - Unexpected SyntaxError: SyntaxError: Expected RBrace, got Star (peek: Identifier("method"))
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 100/23900 processed | passed 35 | failed 65 | skipped 0 | pass rate 35.00%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 200/23900 processed | passed 45 | failed 155 | skipped 0 | pass rate 22.50%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 300/23900 processed | passed 91 | failed 209 | skipped 0 | pass rate 30.33%
+TypeError: expected function, got undefined
+Progress: 400/23900 processed | passed 164 | failed 236 | skipped 0 | pass rate 41.00%
+Progress: 500/23900 processed | passed 173 | failed 327 | skipped 0 | pass rate 34.60%
+TypeError: expected function, got undefined
+SKIP: test262/test/language/comments/hashbang/module.js - unsupported flags: module
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 600/23900 processed | passed 214 | failed 385 | skipped 1 | pass rate 35.73%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got undefined
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 700/23900 processed | passed 249 | failed 450 | skipped 1 | pass rate 35.62%
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Progress: 800/23900 processed | passed 252 | failed 547 | skipped 1 | pass rate 31.54%
+SKIP: test262/test/language/eval-code/direct/export.js - unsupported flags: module
+SKIP: test262/test/language/eval-code/direct/import.js - unsupported flags: module
+Progress: 900/23900 processed | passed 268 | failed 629 | skipped 3 | pass rate 29.88%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+SKIP: test262/test/language/eval-code/indirect/export.js - unsupported flags: module
+SKIP: test262/test/language/eval-code/indirect/import.js - unsupported flags: module
+Progress: 1000/23900 processed | passed 291 | failed 704 | skipped 5 | pass rate 29.25%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1100/23900 processed | passed 312 | failed 780 | skipped 8 | pass rate 28.57%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1200/23900 processed | passed 341 | failed 851 | skipped 8 | pass rate 28.61%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1300/23900 processed | passed 388 | failed 904 | skipped 8 | pass rate 30.03%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1400/23900 processed | passed 443 | failed 949 | skipped 8 | pass rate 31.82%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1500/23900 processed | passed 478 | failed 1014 | skipped 8 | pass rate 32.04%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1600/23900 processed | passed 496 | failed 1096 | skipped 8 | pass rate 31.16%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1700/23900 processed | passed 519 | failed 1173 | skipped 8 | pass rate 30.67%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1800/23900 processed | passed 542 | failed 1250 | skipped 8 | pass rate 30.25%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 1900/23900 processed | passed 595 | failed 1297 | skipped 8 | pass rate 31.45%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 2000/23900 processed | passed 635 | failed 1357 | skipped 8 | pass rate 31.88%
+Progress: 2100/23900 processed | passed 652 | failed 1437 | skipped 11 | pass rate 31.21%
+Progress: 2200/23900 processed | passed 673 | failed 1513 | skipped 14 | pass rate 30.79%
+Progress: 2300/23900 processed | passed 692 | failed 1594 | skipped 14 | pass rate 30.27%
+TypeError: expected function, got undefined
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+TypeError: expected function, got Object
+Async function done, resolving promise
+Polyfill: resolve called with undefined 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+Async function done, resolving promise
+Polyfill: resolve called with 0 
+Polyfill: queueMicrotask is function 
+TypeError: expected function, got undefined
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Progress: 2400/23900 processed | passed 728 | failed 1658 | skipped 14 | pass rate 30.51%
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Polyfill: then called, state = rejected 
+Polyfill: then called, state = pending 
+Async function done, resolving promise
+Polyfill: resolve called with function () { [code] } 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Polyfill: then called, state = pending 
+Polyfill: then called, state = rejected 
+Polyfill: then called, state = rejected 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Async function done, resolving promise
+Polyfill: resolve called with 1 
+Polyfill: queueMicrotask is function 
+Polyfill: then called, state = fulfilled 
+Polyfill: then called, state = rejected 
+Polyfill: then called, state = rejected 
+Async function yielded
+Polyfill: then called, state = rejected 

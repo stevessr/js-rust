@@ -1,0 +1,247 @@
+warning: variable does not need to be mutable
+   --> src/parser.rs:336:25
+    |
+336 |                     let mut pattern = self.parse_binding_pattern(allow_in)?;
+    |                         ----^^^^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/parser.rs:961:13
+    |
+961 |         let mut is_default = false;
+    |             ----^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:327:13
+    |
+327 |         let mut func_proto_props: HashMap<String, PropertyDescriptor> = HashMap::new();
+    |             ----^^^^^^^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:421:13
+    |
+421 |         let mut make_ctor = move |name: &str, proto: JsValue| {
+    |             ----^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:711:13
+    |
+711 |         let mut make_err = move |name: &str| {
+    |             ----^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:983:71
+    |
+983 |         let regexp_ctor = JsValue::NativeFunctionWithProperties(move |interp, _, args| {
+    |                                                                       ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `pattern`
+   --> src/interpreter.rs:930:47
+    |
+930 |                 if let JsValue::RegExp(regex, pattern, flags, last_index_arc) = this {
+    |                                               ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_pattern`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:389:111
+    |
+389 |         func_proto_props.insert("bind".to_string(), PropertyDescriptor::default_data(JsValue::NativeFunction(|interp, this, args| {
+    |                                                                                                               ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:335:30
+    |
+335 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |                              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `i`
+    --> src/interpreter.rs:1688:22
+     |
+1688 |                 for (i, elem) in elements.iter().enumerate() {
+     |                      ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `promise_rej_for_step`
+    --> src/interpreter.rs:3173:33
+     |
+3173 | ...                   let promise_rej_for_step = promise_rej.clone();
+     |                           ^^^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_promise_rej_for_step`
+
+warning: variable does not need to be mutable
+    --> src/interpreter.rs:3359:21
+     |
+3359 |                 let mut my_env = record_arc.lock().unwrap().environment.clone();
+     |                     ----^^^^^^
+     |                     |
+     |                     help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:37:20
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variable does not need to be mutable
+  --> src/ai_vercel.rs:72:9
+   |
+72 |     let mut payload = vercel_to_openai(&model_id, &options_json, is_stream, mode);
+   |         ----^^^^^^^
+   |         |
+   |         help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:83:68
+   |
+83 |     let runner = JsValue::NativeFunctionWithClosure(Arc::new(move |interp, _, args| {
+   |                                                                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variant `Backtick` is never constructed
+  --> src/lexer.rs:10:476
+   |
+ 2 | ...um Token {
+   |       ----- variant in this enum
+...
+10 | ...us, Minus, Star, Slash, Percent, PercentAssign, PlusPlus, MinusMinus, Assign, PlusAssign, MinusAssign, StarAssign, SlashAssign, Eq, StrictEq, NotEq, StrictNotEq, Not, Lt, Gt, Lte, Gte, LShift, RShift, URShift, LShiftAssign, RShiftAssign, URShiftAssign, BitAnd, BitOr, BitXor, BitNot, BitAndAssign, BitOrAssign, BitXorAssign, And, Or, Question, Coalesce, Instanceof, In, LParen, RParen, LBrace, RBrace, LBracket, RBracket, Dot, Colon, Comma, Semicolon, Arrow, Ellipsis, Backtick, 
+   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^
+   |
+   = note: `Token` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `get_parent` is never used
+   --> src/environment.rs:117:12
+    |
+ 17 | impl Environment {
+    | ---------------- method in this implementation
+...
+117 |     pub fn get_parent(&self) -> Option<Arc<Mutex<Environment>>> {
+    |            ^^^^^^^^^^
+
+warning: fields `source_path`, `environment`, `namespace`, `evaluated`, and `statements` are never read
+   --> src/interpreter.rs:166:9
+    |
+165 | pub struct ModuleRecord {
+    |            ------------ fields in this struct
+166 |     pub source_path: String,
+    |         ^^^^^^^^^^^
+167 |     pub environment: Arc<Mutex<Environment>>,
+    |         ^^^^^^^^^^^
+168 |     pub namespace: JsValue,
+    |         ^^^^^^^^^
+169 |     pub evaluated: bool,
+    |         ^^^^^^^^^
+170 |     pub statements: Vec<Statement>,
+    |         ^^^^^^^^^^
+
+warning: method `to_primitive` is never used
+    --> src/interpreter.rs:1291:8
+     |
+ 173 | impl Interpreter {
+     | ---------------- method in this implementation
+...
+1291 |     fn to_primitive(&mut self, val: &JsValue, preferred_type: Option<&str>) -> Result<JsValue, JsValue> {
+     |        ^^^^^^^^^^^^
+
+warning: methods `load_module`, `link_module`, `evaluate_module`, `resolve_path`, `export_declaration_names`, and `export_pattern_names` are never used
+    --> src/interpreter.rs:3318:12
+     |
+2573 | impl Interpreter {
+     | ---------------- methods in this implementation
+...
+3318 |     pub fn load_module(&mut self, path: &str) -> Result<Arc<Mutex<ModuleRecord>>, String> {
+     |            ^^^^^^^^^^^
+...
+3344 |     pub fn link_module(&mut self, path: &str) -> Result<(), JsValue> {
+     |            ^^^^^^^^^^^
+...
+3381 |     pub fn evaluate_module(&mut self, path: &str) -> Result<JsValue, JsValue> {
+     |            ^^^^^^^^^^^^^^^
+...
+3438 |     fn resolve_path(&self, base: &str, relative: &str) -> String {
+     |        ^^^^^^^^^^^^
+...
+3447 |     fn export_declaration_names(&mut self, ns: JsValue, decl: &Statement) -> Result<(), JsValue> {
+     |        ^^^^^^^^^^^^^^^^^^^^^^^^
+...
+3467 |     fn export_pattern_names(&mut self, ns: JsValue, pattern: &BindingPattern) -> Result<(), JsValue> {
+     |        ^^^^^^^^^^^^^^^^^^^^
+
+warning: `js-rust` (bin "js-rust") generated 20 warnings (run `cargo fix --bin "js-rust" -p js-rust` to apply 15 suggestions)
+    Finished `release` profile [optimized] target(s) in 0.11s
+     Running `target/release/js-rust --test262 test262/test/language/expressions`
+Running Test262 directory target: test262/test/language/expressions
+Using harness directory: test262/harness
+Running tests in test262/test/language/expressions (11095 discovered)...
+FAIL: test262/test/language/expressions/addition/S11.6.1_A1.js - Unexpected error: ReferenceError: u0009 is not defined
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.1_T2.js - Unexpected error: Error: #1.2: x + 1 throw ReferenceError. Actual: ReferenceError: x is not defined
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.1_T3.js - Unexpected error: Error: #1.2: 1 + y throw ReferenceError. Actual: ReferenceError: y is not defined
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.2_T1.js - Unexpected error: Error: #1: {valueOf: function() {return 1}} + 1 === 2. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.2_T2.js - Unexpected error: ReferenceError: Date is not defined
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.2_T3.js - Unexpected error: Error: #1: function f1() {return 0;}; f1 + 1 === f1.toString() + 1
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.3_T1.js - Unexpected error: Error: #1.3: var x = { valueOf: function () { throw "x"; } }; var y = { valueOf: function () { throw "y"; } }; x + y throw "x". Actual: Error: #1.1: var x = { valueOf: function () { throw "x"; } }; var y = { valueOf: function () { throw "y"; } }; x + y throw "x". Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A2.4_T3.js - Unexpected error: Error: #1.2: x + (x = 1) throw ReferenceError. Actual: ReferenceError: x is not defined
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.1_T1.1.js - Unexpected error: Error: #2: new Boolean(true) + true === 2. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.1_T1.2.js - Unexpected error: Error: #2: new Number(1) + 1 === 2. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.1_T2.1.js - Unexpected error: Error: #3: new Boolean(true) + 1 === 2. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.1_T2.2.js - Unexpected error: Error: #3: new Number(1) + null === 1. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.1_T2.5.js - Unexpected error: Error: #3: new Boolean(true) + null === 1. Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T1.1.js - Unexpected error: Error: #2: new String("1") + "1" === "11". Actual: [object Object]1
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T1.2.js - Unexpected error: Error: #1: ({} + function(){return 1}) === ({}.toString() + function(){return 1}.toString()). Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T2.1.js - Unexpected error: Error: #3: new String("1") + 1 === "11". Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T2.2.js - Unexpected error: Error: #3: new Boolean(true) + "1" === "true1". Actual: [object Object]1
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T2.3.js - Unexpected error: Error: #3: new String("1") + undefined === "1undefined". Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A3.2_T2.4.js - Unexpected error: Error: #3: new String("1") + null === "1null". Actual: NaN
+FAIL: test262/test/language/expressions/addition/S11.6.1_A4_T3.js - Unexpected error: Error: #1: Infinity + Infinity === Infinity. Actual: Infinity
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+Progress: 100/11095 processed | passed 10 | failed 90 | skipped 0 | pass rate 10.00%
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined
+TypeError: expected function, got undefined

@@ -1,0 +1,15 @@
+[package]
+name = "js-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+regex = "1"
+regress = "0.10"
+walkdir = "2"
+rand = "0.10.1"
+serde_json = "1.0.149"
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+tokio = { version = "1", features = ["full"] }

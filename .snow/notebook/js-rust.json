@@ -1,0 +1,29 @@
+{
+  "src/interpreter.rs": [
+    {
+      "id": "notebook-1776264378267_q7qutz6yc",
+      "filePath": "src/interpreter.rs",
+      "note": "⚠️ EvaluationResult 现在依赖 Empty + Break/Continue 携带可选值来实现类似 UpdateEmpty 的完成值传播；不要再把 if/loop 条件求值写回 unwrap_or(...) 吞错，否则 Test262 completion/abrupt-completion 用例会回退。",
+      "createdAt": "2026-04-15T22:46:18.267",
+      "updatedAt": "2026-04-15T22:46:18.267"
+    }
+  ],
+  "src/parser.rs": [
+    {
+      "id": "notebook-1776265416150_xsjvy2suy",
+      "filePath": "src/parser.rs",
+      "note": "⚠️ `let` 现在不是无条件 lexical declaration：`is_lexical_declaration_start()` 依赖 `peek_token_preceded_by_line_terminator` 区分 `let[` 与 `let {` / `let identifier` 的换行场景，改坏后会让 Test262 的 if/ASI 用例回退。",
+      "createdAt": "2026-04-15T23:03:36.150",
+      "updatedAt": "2026-04-15T23:03:36.150"
+    }
+  ],
+  "src/lexer.rs": [
+    {
+      "id": "notebook-1776265416227_llwdrplm8",
+      "filePath": "src/lexer.rs",
+      "note": "⚠️ `line_terminator_before_current_token` 是 parser 做最小 ASI/no-LineTerminator 判定的唯一信号；`skip_whitespace()` 必须持续记录空白/单行注释/多行注释里的换行，否则 `return`/`throw`/`let` 相关 Test262 会回退。",
+      "createdAt": "2026-04-15T23:03:36.227",
+      "updatedAt": "2026-04-15T23:03:36.227"
+    }
+  ]
+}

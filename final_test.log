@@ -1,0 +1,210 @@
+warning: variable does not need to be mutable
+   --> src/parser.rs:336:25
+    |
+336 |                     let mut pattern = self.parse_binding_pattern(allow_in)?;
+    |                         ----^^^^^^^
+    |                         |
+    |                         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src/parser.rs:961:13
+    |
+961 |         let mut is_default = false;
+    |             ----^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:435:13
+    |
+435 |         let mut make_ctor = move |name: &str, proto: JsValue| {
+    |             ----^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src/interpreter.rs:944:13
+    |
+944 |         let mut make_err = move |name: &str| {
+    |             ----^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: unused variable: `interp`
+    --> src/interpreter.rs:1216:71
+     |
+1216 |         let regexp_ctor = JsValue::NativeFunctionWithProperties(move |interp, _, args| {
+     |                                                                       ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `pattern`
+    --> src/interpreter.rs:1163:47
+     |
+1163 |                 if let JsValue::RegExp(regex, pattern, flags, last_index_arc) = this {
+     |                                               ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_pattern`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:903:49
+    |
+903 |         let bool_ctor = create_native(&interp, |interp, this, args| {
+    |                                                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `data`
+   --> src/interpreter.rs:871:56
+    |
+871 | ...                   if let Ok(JsValue::Array { data, .. }) = interp.get_property(source.clone(), "keys") {
+    |                                                  ^^^^ help: try ignoring the field: `data: _`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:805:51
+    |
+805 |         let string_ctor = create_native(&interp, |interp, this, args| {
+    |                                                   ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:380:30
+    |
+380 |         let create_native = |interp: &Interpreter, f: fn(&mut Interpreter, JsValue, Vec<JsValue>) -> Result<JsValue, JsValue>| {
+    |                              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `interp`
+   --> src/interpreter.rs:362:111
+    |
+362 |         func_proto_props.insert("bind".to_string(), PropertyDescriptor::default_data(JsValue::NativeFunction(|interp, this, args| {
+    |                                                                                                               ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: unused variable: `i`
+    --> src/interpreter.rs:1959:22
+     |
+1959 |                 for (i, elem) in elements.iter().enumerate() {
+     |                      ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `promise_rej_for_step`
+    --> src/interpreter.rs:3459:33
+     |
+3459 | ...                   let promise_rej_for_step = promise_rej.clone();
+     |                           ^^^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_promise_rej_for_step`
+
+warning: variable does not need to be mutable
+    --> src/interpreter.rs:3645:21
+     |
+3645 |                 let mut my_env = record_arc.lock().unwrap().environment.clone();
+     |                     ----^^^^^^
+     |                     |
+     |                     help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:37:20
+   |
+37 | fn create_provider(interp: &mut Interpreter, provider_name: &str) -> JsValue {
+   |                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variable does not need to be mutable
+  --> src/ai_vercel.rs:72:9
+   |
+72 |     let mut payload = vercel_to_openai(&model_id, &options_json, is_stream, mode);
+   |         ----^^^^^^^
+   |         |
+   |         help: remove this `mut`
+
+warning: unused variable: `interp`
+  --> src/ai_vercel.rs:83:68
+   |
+83 |     let runner = JsValue::NativeFunctionWithClosure(Arc::new(move |interp, _, args| {
+   |                                                                    ^^^^^^ help: if this is intentional, prefix it with an underscore: `_interp`
+
+warning: variant `Backtick` is never constructed
+  --> src/lexer.rs:10:476
+   |
+ 2 | ...um Token {
+   |       ----- variant in this enum
+...
+10 | ...us, Minus, Star, Slash, Percent, PercentAssign, PlusPlus, MinusMinus, Assign, PlusAssign, MinusAssign, StarAssign, SlashAssign, Eq, StrictEq, NotEq, StrictNotEq, Not, Lt, Gt, Lte, Gte, LShift, RShift, URShift, LShiftAssign, RShiftAssign, URShiftAssign, BitAnd, BitOr, BitXor, BitNot, BitAndAssign, BitOrAssign, BitXorAssign, And, Or, Question, Coalesce, Instanceof, In, LParen, RParen, LBrace, RBrace, LBracket, RBracket, Dot, Colon, Comma, Semicolon, Arrow, Ellipsis, Backtick, 
+   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^^^^^^^^
+   |
+   = note: `Token` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `get_parent` is never used
+   --> src/environment.rs:117:12
+    |
+ 17 | impl Environment {
+    | ---------------- method in this implementation
+...
+117 |     pub fn get_parent(&self) -> Option<Arc<Mutex<Environment>>> {
+    |            ^^^^^^^^^^
+
+warning: fields `source_path`, `environment`, `namespace`, `evaluated`, and `statements` are never read
+   --> src/interpreter.rs:166:9
+    |
+165 | pub struct ModuleRecord {
+    |            ------------ fields in this struct
+166 |     pub source_path: String,
+    |         ^^^^^^^^^^^
+167 |     pub environment: Arc<Mutex<Environment>>,
+    |         ^^^^^^^^^^^
+168 |     pub namespace: JsValue,
+    |         ^^^^^^^^^
+169 |     pub evaluated: bool,
+    |         ^^^^^^^^^
+170 |     pub statements: Vec<Statement>,
+    |         ^^^^^^^^^^
+
+warning: methods `load_module`, `link_module`, `evaluate_module`, `resolve_path`, `export_declaration_names`, and `export_pattern_names` are never used
+    --> src/interpreter.rs:3604:12
+     |
+2844 | impl Interpreter {
+     | ---------------- methods in this implementation
+...
+3604 |     pub fn load_module(&mut self, path: &str) -> Result<Arc<Mutex<ModuleRecord>>, String> {
+     |            ^^^^^^^^^^^
+...
+3630 |     pub fn link_module(&mut self, path: &str) -> Result<(), JsValue> {
+     |            ^^^^^^^^^^^
+...
+3667 |     pub fn evaluate_module(&mut self, path: &str) -> Result<JsValue, JsValue> {
+     |            ^^^^^^^^^^^^^^^
+...
+3724 |     fn resolve_path(&self, base: &str, relative: &str) -> String {
+     |        ^^^^^^^^^^^^
+...
+3733 |     fn export_declaration_names(&mut self, ns: JsValue, decl: &Statement) -> Result<(), JsValue> {
+     |        ^^^^^^^^^^^^^^^^^^^^^^^^
+...
+3753 |     fn export_pattern_names(&mut self, ns: JsValue, pattern: &BindingPattern) -> Result<(), JsValue> {
+     |        ^^^^^^^^^^^^^^^^^^^^
+
+warning: `js-rust` (bin "js-rust") generated 21 warnings (run `cargo fix --bin "js-rust" -p js-rust` to apply 17 suggestions)
+    Finished `release` profile [optimized] target(s) in 0.06s
+     Running `target/release/js-rust --test262 test262/test/language`
+Running Test262 directory target: test262/test/language
+Using harness directory: test262/harness
+Running tests in test262/test/language (23900 discovered)...
+FAIL: test262/test/language/arguments-object/10.5-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.5-1gs.js - Expected SyntaxError during parse but parsed successfully.
+FAIL: test262/test/language/arguments-object/10.5-7-b-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.5-7-b-4-s.js - Unexpected error: ReferenceError: _10_5_7_b_4_1 is not defined
+FAIL: test262/test/language/arguments-object/10.6-10-c-ii-1.js - Unexpected error: Error: foo(10,"sss",1) !== true
+FAIL: test262/test/language/arguments-object/10.6-10-c-ii-2.js - Unexpected error: Error: foo(10,"sss",1) !== true
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-11-b-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-12-2.js - Unexpected error: ReferenceError: desc is not defined
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-13-a-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-13-c-1-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-13-c-2-s.js - Unexpected error: ReferenceError: desc is not defined
+FAIL: test262/test/language/arguments-object/10.6-13-c-3-s.js - Unexpected error: ReferenceError: desc is not defined
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-14-c-1-s.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/10.6-14-c-4-s.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-2gs.js - Unexpected error: Error:  Expected a undefined to be thrown but no exception was thrown at all
+FAIL: test262/test/language/arguments-object/10.6-6-1.js - Unexpected error: ReferenceError: desc is not defined
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-6-2.js - HARNESS EVAL FAIL: TypeError
+TypeError: expected function, got undefined
+FAIL: test262/test/language/arguments-object/10.6-7-1.js - HARNESS EVAL FAIL: TypeError
+FAIL: test262/test/language/arguments-object/S10.6_A3_T1.js - Unexpected error: Error: #1: arguments object doesn't exists
+FAIL: test262/test/language/arguments-object/S10.6_A3_T2.js - Unexpected error: Error: #1: arguments object don't exists

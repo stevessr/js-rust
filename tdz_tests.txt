@@ -1,0 +1,6 @@
+test262/test/staging/sm/class/derivedConstructorTDZOffEdge.js
+test262/test/staging/sm/class/derivedConstructorTDZReturnUndefined.js
+test262/test/staging/sm/class/derivedConstructorTDZReturnObject.js
+test262/test/staging/sm/class/derivedConstructorTDZExplicitThis.js
+test262/test/staging/sm/class/derivedConstructorTDZReturnAliasedTry.js
+test262/test/staging/sm/class/derivedConstructorTDZReturnTry.js
